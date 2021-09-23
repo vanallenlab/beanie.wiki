@@ -10,7 +10,7 @@ For each subsample belonging to the fold, a Mann-Whitney U (MWU) test between th
 1. **Empirical p-value calculation:** The percentile of the subsample’s p-value against matched (bin-signature matching) null p-value distribution is calculated (empirical p-value). A median empirical p-value is calculated for these subsamples to represent the fold's p-value, followed by a median across all folds to represent the cell’s p-value. 
 2. **Robustness estimation:** To quantify robustness of the test signature to sample exclusion, a ratio (henceforth referred to as the Fold Rejection Ratio (FRR)) is defined, and calculated for every fold. It is the ratio of number of subsamples with empirical p-value ≤ 0.05 when the sample is excluded to when it is not excluded. If FRR ≥ 0.9 (tunable parameter) for all folds, the signature is labelled as robust.
 
-For a BEANIE object `bobj` - 
+To run differential testing for BEANIE object `bobj` - 
 ```
 # Run the Differential Testing workflow
 bobj.DifferentialExpression()
