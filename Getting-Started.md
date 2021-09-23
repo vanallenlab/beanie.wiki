@@ -62,3 +62,9 @@ For an Anndata object `adata_subset` containing cells from the particular cell t
 adata_subset.obs.to_csv("metad.csv")
 ```
 
+## Signature File
+
+This file should contain the list of genes belonging to each signature that the user wants to test. The acceptable formats are as follows 
+* `.gmt` - each row containing the gene names of particular signature; row names corresponding to signature names.
+* `.csv`/`.tsv` - every column containing the gene names of particular signature; column names corresponding to signature names.
+
