@@ -1,6 +1,3 @@
-# Signature Scoring
-The first step of the analysis is signature scoring. 
-
 To run the signature scoring method - 
 
 ```
