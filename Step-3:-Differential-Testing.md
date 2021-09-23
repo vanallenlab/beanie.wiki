@@ -20,3 +20,14 @@ bobj.GetDifferentialExpressionSummary()
 ```
 
 _**Note: This is the most time consuming step, and can take longer than an hour depending on the size of your dataset. A progress bar is displayed to anticipate the expected time.**_
+
+### Gene Importance Ranking
+The top genes (ranked according to log2 fold change and robustness to sample exclusion) can also be found. This is particularly useful for users when they have large number of genes in a signature and want to know relative importance of genes.
+
+```
+# Run the Gene Ranking workflow
+bobj.DriverGenes()
+
+# View the results
+bobj.GetDriverGenesSummary()
+```
