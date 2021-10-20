@@ -1,6 +1,6 @@
 # Prepare Input files
 
-It is highly recommended that BEANIE is run after cell type annotations, so the counts matrix and the metadata file should be prepared only for the subset of cells belonging to the cell type to be tested.
+It is recommended to use BEANIE after cell type annotations. Therefore, the counts matrix and the metadata file should be prepared only for the subset of cells belonging to the cell type being tested.
 
 For extracting a subset of cells -
 ```
@@ -12,7 +12,7 @@ adata_subset = adata[adata.obs.cell_type=="Malignant",:]
 ```
 
 ## Counts Matrix
-BEANIE uses the (genes x cells) counts matrix as input. `.csv`, `.tsv`, `.h5ad` file formats are acceptable. It must also be specified whether the input counts matrix is normalised, by the parameter `normalised = True` (by default, it is **False**)
+BEANIE uses the (genes x cells) counts matrix as input. `.csv`, `.tsv`, `.h5ad` file formats are acceptable. It should also be specified whether the input counts matrix is normalised, by setting the parameter `normalised = True` in BEANIE's object definition (by default, it is **False**)
 
 ### Preparing Counts Matrix from a Seurat Object
 
@@ -46,7 +46,7 @@ adata_subset.write_h5ad("adata_subset.h5ad")
 
 ## Metadata File
 
-This file should contain two columns, `patient_id` and `group_id`, corresponding to each cell present in the counts matrix. Currently the method only supports comparisons between two treatment groups. `.csv` and `.tsv` formats are accepted.
+This file should contain two columns, `patient_id` and `group_id`, corresponding to each cell present in the counts matrix. Presently, the method only supports comparisons between two treatment groups. `.csv` and `.tsv` formats are accepted.
 
 ### Preparing metadata file from a Seurat object 
 
@@ -64,7 +64,7 @@ adata_subset.obs.to_csv("metad.csv")
 
 ## Test Signatures File
 
-This file should contain the list of genes belonging to the corresponding test signatures. The acceptable formats are as follows 
+This file should contain the list of genes belonging to the corresponding test signatures. The acceptable formats are as follows -
 * `.gmt` - each row containing the gene names of particular signature; row names corresponding to test signature.
 * `.csv`/`.tsv` - every column containing the gene names of particular signature; column names corresponding to test signature.
 
