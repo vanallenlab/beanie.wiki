@@ -1,6 +1,6 @@
 <img src="https://github.com/sjohri20/beanie/blob/main/figs/differential_testing.png" width=1200>
 
-A multi-step strategy - which includes a combination of sample exclusion, subsampling and statistical test - is adopted to identify differentially enriched signatures. 
+A multi-step strategy - which includes a combination of sample exclusion, subsampling and statistical tests - is adopted to identify differentially enriched signatures. 
 
 ### Folds and Subsampling
 First, the data is divided into folds, where each fold represents the exclusion of one sample from either group. For each fold, cells are subsampled such that each sample is represented by equal numbers of cells. This is done by first subsampling an equal number of cells from all patients, followed by additional subsampling in the patient-excluded group to compensate for the cells that would have been subsampled from the excluded patient. The subsampling is then repeated multiple times to establish adequate representation of each patient sample.
