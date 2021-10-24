@@ -46,7 +46,7 @@ adata_subset.write_h5ad("adata_subset.h5ad")
 
 ## Metadata File
 
-This file should contain two columns, `patient_id` and `group_id`, corresponding to each cell present in the counts matrix. Presently, the method only supports comparisons between two treatment groups. `.csv` and `.tsv` formats are accepted.
+This file should contain two columns, `sample_id` and `group_id`, corresponding to each cell present in the counts matrix. Presently, the method only supports comparisons between two groups. `.csv` and `.tsv` formats are accepted.
 
 ### Preparing metadata file from a Seurat object 
 
