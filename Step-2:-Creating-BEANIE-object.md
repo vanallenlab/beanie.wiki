@@ -9,4 +9,5 @@ bobj = bn.Beanie(counts_path = "./sample_files/adata_subset.h5ad",
 
 ```
 `min_cells` - QC parameter to remove samples which have less than the minimum cells specified here. Default value is 50, and it is recommended to set this value equal or higher than this.
+
 `bin_size` - parameter to determine the granularity of correction with background distribution. Higher values will lead to lower run time and lesser granularity. This parameter has been not been found to have a large effect on the final results.
