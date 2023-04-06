@@ -1,1 +1,1 @@
-![](https://github.com/sjohri20/beanie/blob/main/figs/beanie_workflow.png)
+![](https://github.com/vanallenlab/beanie/blob/main/figs/beanie_workflow.png)
