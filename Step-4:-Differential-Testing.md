@@ -1,4 +1,4 @@
-<img src="https://github.com/sjohri20/beanie/blob/main/figs/differential_testing.png" width=1200>
+<img src="https://github.com/vanallenlab/beanie/blob/main/figs/differential_testing.png" width=1200>
 
 A multi-step strategy - which includes a combination of sample exclusion, subsampling and statistical tests - is adopted to identify differentially enriched signatures. 
 
