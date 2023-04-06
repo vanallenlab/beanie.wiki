@@ -6,7 +6,7 @@ All signatures which have significant p values are shown in this plot, with the 
 ```
 beanie_obj_melanoma.BarPlot()
 ```
-![](https://github.com/sjohri20/beanie/blob/main/figs/barplot.jpg)
+![](https://github.com/vanallenlab/beanie/blob/main/figs/barplot.jpg)
 
 ## Dropout Plot 
 
@@ -14,7 +14,7 @@ This plot is specially for visualising the non-robust signatures in detail. It s
 ```
 beanie_obj_melanoma.PatientDropoutPlot()
 ```
-![](https://github.com/sjohri20/beanie/blob/main/figs/dropoutplot.jpg)
+![](https://github.com/vanallenlab/beanie/blob/main/figs/dropoutplot.jpg)
 ## Heatmap 
 
 This plot shows the top genes for each signature. By default it plots for 5 signatures which have lowest corrected p-values, but it is recommended that the user uses this plot to visualise for other signatures too. A list of signature names to be plotted can be passed as a parameter to this function.
@@ -22,7 +22,7 @@ This plot shows the top genes for each signature. By default it plots for 5 sign
 bobj.HeatmapDriverGenes(signature_names = ["signature_1", "signature_2", "signature_3"])
 ```
 <p align="center">
-   <img src = "https://github.com/sjohri20/beanie/blob/main/figs/heatmap.jpg" width="400" height="500">
+   <img src = "https://github.com/vanallenlab/beanie/blob/main/figs/heatmap.jpg" width="400" height="500">
 </p>
 
 ## Upset Plots 
