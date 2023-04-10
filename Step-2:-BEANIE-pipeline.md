@@ -8,13 +8,13 @@ bobj = bn.Beanie(counts_path = "./data/adata_subset.h5ad",
              	     metad_path = "./data/metad.csv",
              	     sig_path = "./data/signatures.gmt",
              	     normalised = True,
-     output_dir = "./beanie_out/")
+                     output_dir = "./beanie_out/")
 
 ```
 
 Additional parameters that can be tuned according to the user’s preferences are - 
-* `min_cells` - QC parameter to remove samples that have less than the minimum cells specified here. Default value is 50, and it is recommended to set this value equal to or higher than this.
-* `bins` - bool parameter to set whether binning by signature size should be done for generating background gene signatures. Default value is **False**. If set = True, `bin_size` can be used for tuning the bin size.  
+* `min_cells` - QC parameter to remove samples that have less than the minimum cells specified here. The default value is 50, and it is recommended to set this value equal to or higher than this.
+* `bins` - bool parameter to set whether binning by signature size should be done for generating background gene signatures. The default value is **False**. If set = True, `bin_size` can be used for tuning the bin size.  
 
 # Signature scoring
 
@@ -30,7 +30,7 @@ The `no_random_sigs` argument can also be provided to tune the number of backgro
 
 # Differential Enrichment of Gene Signatures
 
-BEANIE’s differential enrichment consists of subsampling, leave-one-out cross validation and biological contextualization of p-values. It can be run as follows -  
+BEANIE’s differential enrichment consists of subsampling, leave-one-out cross-validation, and biological contextualization of p-values. It can be run as follows -  
 
 ```
 # run the Differential Testing workflow
@@ -40,13 +40,13 @@ bobj.DifferentialExpression()
 bobj.GetDifferentialExpressionSummary()
 ```
 
-_**Note: This is the most time consuming step, and can take longer than an hour depending on the size of your dataset. A progress bar is displayed to anticipate the expected time.**_
+_**Note: This is the most time-consuming step, and can take longer than an hour depending on the size of your dataset. A progress bar is displayed to anticipate the expected time.**_
 
 # Gene Importance Ranking
 
-BEANIE can also be used to identify top genes based on their ranking by log2 fold change and robustness to sample exclusion. This feature is particularly useful for gene signatures containing a large number of genes. To run the gene ranking workflow:
+BEANIE can also be used to identify top genes based on their ranking by log2 fold change and robustness to sample exclusion. This feature is particularly useful for gene signatures containing a large number of genes. To run the gene rank workflow:
 
 ```
-bobj.DriverGenes()
-bobj.GetDriverGenesSummary()
+bobj.RankGenes()
+bobj.GetRankGenesSummary()
 ```
