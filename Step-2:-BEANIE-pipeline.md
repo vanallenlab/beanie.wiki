@@ -18,7 +18,7 @@ Additional parameters that can be tuned according to the user’s preferences ar
 
 # Signature scoring
 
-BEANIE offers multiple signature scoring methods, including the default AUCell-inspired method. Other available methods are the weighted mean and z-scoring. The implementation details can be found in the paper.
+BEANIE offers multiple signature scoring methods, including the default AUCell-inspired method ("beanie"). Other available methods are the weighted mean ("mean") and z-scoring ("combined-z"). The implementation details can be found in the paper.
 
 To run signature scoring:
 
